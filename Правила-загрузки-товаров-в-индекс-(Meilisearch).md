@@ -69,14 +69,14 @@
 | `in_stock` | `ProductIsAvailable` | `True`, если доступен хотя бы один размер модели. |
 | `is_sale` | Calculation | `True`, если `discount > 0`. |
 
-### Массивы вариантов (Variants Arrays)
+### Массивы вариантов
 | Logical Key | Источник (Mindbox/Raw) | Описание |
 | :--- | :--- | :--- |
 | `sizes` | `ProductCustomFieldsSize` | Массив (Array) доступных размеров в наличии. |
 | `variant_ids` | `ProductIdsInsalesId` | Массив (Array) системных ID вариантов, которые есть в наличии. |
 | `urls` | `ProductUrl` | Массив (Array) ссылок на страницы вариантов товара. |
 
-### Скоринг и временные метки (Scoring & Timestamps)
+### Скоринг и временные метки
 | Logical Key | Источник / Вычисление | Описание |
 | :--- | :--- | :--- |
 | `is_new` | Hardcoded (`False`) | Флаг новинки (зарезервировано под будущую бизнес-логику). |
